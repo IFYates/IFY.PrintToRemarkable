@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Meta/">
+    <File Path="global.json" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+    <File Path="web/index.html" />
+  </Folder>
+  <Project Path="src/IFY.PrintToRemarkable/IFY.PrintToRemarkable.csproj" />
+</Solution>

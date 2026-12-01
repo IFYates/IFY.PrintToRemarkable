@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "IFY.PrintToRemarkable": {
+      "commandName": "Project",
+      "xcommandLineArgs": "--file \"G:\\Downloads\\pending.pdf\""
+    }
+  }
+}
